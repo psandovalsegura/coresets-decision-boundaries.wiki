@@ -11,9 +11,9 @@ Against a reasonably strong attack (20-step Linf PGD with epsilon 8/255)
 python eval.py --adversarial --attack_iters 20 --epsilon 8
 ```
 we get:
-Test Accuracy: 5.55 %
-Coreset Accuracy: 5.82 %
-Attack Success: 94.45 %
+**Test Accuracy: 5.55 %**
+**Coreset Accuracy: 5.82 %**
+**Attack Success: 94.45 %**
 
 
 Against a weak attack (1-step Linf PGD with epsilon 4/255)
@@ -21,15 +21,15 @@ Against a weak attack (1-step Linf PGD with epsilon 4/255)
 python eval.py --adversarial --attack_iters 1 --epsilon 4
 ```
 we get:
-Test Accuracy: 60.17 %
-Coreset Accuracy: 60.69 %
-Attack Success: 39.83 %
+**Test Accuracy: 60.17 %**
+**Coreset Accuracy: 60.69 %**
+**Attack Success: 39.83 %**
 
 Against an even weaker attack (1-step Linf PGD with epsilon 1/255)
 ```
 python eval.py --adversarial --attack_iters 1 --epsilon 1
 ```
 we get:
-Test Accuracy: 88.16 %
-Coreset Accuracy: 88.19 %
-Attack Success: 11.84 %
+**Test Accuracy: 88.16 %**
+**Coreset Accuracy: 88.19 %**
+**Attack Success: 11.84 %**
